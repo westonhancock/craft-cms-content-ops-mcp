@@ -1,5 +1,12 @@
 # Release Notes for Editor MCP
 
+## Unreleased
+
+### Fixed
+
+- You can now install the plugin with Craft 5.12 and later. Craft 5.12 requires `league/oauth2-server` 9, and the plugin permitted only version 8. The plugin now permits versions 8 and 9, so Composer can update Craft.
+- The OAuth user ID is now a string, as `league/oauth2-server` 9 requires.
+
 ## 0.3.0 - 2026-10-30
 
 ### Changed
