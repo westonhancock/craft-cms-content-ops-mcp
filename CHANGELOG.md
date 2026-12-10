@@ -1,6 +1,6 @@
 # Release Notes for Editor MCP
 
-## Unreleased
+## 0.3.1 - 2026-12-10
 
 ### Fixed
 
